@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Shayan Owais
 
-<!--
-**shayanowais27-design/shayanowais27-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Computer Science student at UBIT, Karachi. I build and deploy web apps and I am learning something new in full stack every week.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend:** React, Next.js, Tailwind CSS, HTML, CSS, JavaScript
+
+**Backend and data:** Node.js, Supabase, Firebase, SQL
+
+**Also:** Python, Java
+
+## Live projects
+
+[LaunchSlot](https://launchslot.netlify.app) - a booking and scheduling web app
+
+[Beck Instruments](https://beck-instruments.vercel.app) - a product catalog website for a business
+
+## What I am building now
+
+A turf booking website with hourly slots, an owner dashboard and double-booking protection, built with React and Supabase.
+
+## Work with me
+
+I take freelance web projects: fixing and deploying AI built apps, small business websites and simple automations.
+
+Fiverr: [shayan_owais](https://www.fiverr.com/shayan_owais)
+
+LinkedIn: [Shayan Owais](https://www.linkedin.com/in/shayan-owais)
+
+Email: shayanowais48@gmail.com
